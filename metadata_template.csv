@@ -1,0 +1,7 @@
+sample,condition,caste,accession,notes
+sample_1,control,worker,,replace these example rows with your real samples
+sample_2,control,worker,,
+sample_3,control,worker,,
+sample_4,exposed,worker,,condition must be exactly two labels: control and one exposure
+sample_5,exposed,worker,,
+sample_6,exposed,worker,,
