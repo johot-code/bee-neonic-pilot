@@ -1,0 +1,9 @@
+sample,group,total_reads,genes_detected
+CON-C06,control,23342200,10641
+CON-C34,control,25063112,10731
+CON-C48,control,22124880,10587
+CON-C61,control,25992172,10707
+IMI-C07,imidacloprid,23570095,10602
+IMI-C32,imidacloprid,20582071,10636
+IMI-C45,imidacloprid,27263200,10720
+IMI-C55,imidacloprid,23664160,10742

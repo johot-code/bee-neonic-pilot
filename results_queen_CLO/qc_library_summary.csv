@@ -1,0 +1,9 @@
+sample,group,total_reads,genes_detected
+CLO-C02,clothianidin,19670813,10650
+CLO-C27,clothianidin,21116233,10525
+CLO-C38,clothianidin,25389916,10569
+CLO-C67,clothianidin,22621896,10722
+CON-C06,control,23342200,10641
+CON-C34,control,25063112,10731
+CON-C48,control,22124880,10587
+CON-C61,control,25992172,10707
